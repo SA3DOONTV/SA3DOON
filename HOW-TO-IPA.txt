@@ -1,0 +1,5 @@
+1. Upload .github/workflows/ios.yml to GitHub repo SA3DOONTV/SA3DOON
+2. Go to Actions tab > Build SA3DOON IPA > Run workflow
+3. Wait 5-10 min, download artifact SA3DOON-ipa
+4. Open SideInstaller > Import SA3DOON.ipa > Install with your Apple ID
+Note: Unsigned IPA needs SideInstaller to sign it on device. If Apple requires signing, use free Apple ID in SideInstaller.
